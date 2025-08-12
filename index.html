@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title >Club de Árabe</title>
+    <link rel="shortcut icon" href="https://cdn.glitch.global/44253698-97aa-4ff4-aee7-3245053cf526/logo1.png?v=1738019801095" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#">Información</a>
+        <a href="#apartado">¿Elige el apartado con el que deseas empezar?</a>
+        <a href="#">Acerca de</a>
+      </nav>
+      <section class="texto-header">
+        <h1>¡Bienvenidos al Club de Árabe! </h1>
+     </section>
+      <div class="wave" style="height: 150px; overflow: hidden;" ><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;"><path d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98 L500.00,150.00 L0.00,150.00 Z" style="stroke: none; fill: #fff;"></path></svg></div>
+   </header>
+   <main>
+       <section class="contenido-info">
+         <div class="reloj">
+          <span id="tiempo">00: 00: 00</span>
+         </div>
+          <div class="card">
+            <button id="btnAudio">Activar Audio</button>
+  <div style="display: flex; justify-content: center; align-items: center; gap: 10px; margin: 10px 0;">
+    <button id="prevDay" style="font-size: 24px; cursor: pointer;">⬅️</button>
+    <span id="fechaMostrada" style="font-size: 18px; font-weight: bold;"></span>
+    <button id="nextDay" style="font-size: 24px; cursor: pointer;">➡️</button>
+  </div>
+
+  <h2>Horarios de oración :</h2>
+<div id="salat-times"></div>
+<audio id="athan-audio" src="https://www.islamcan.com/audio/adhan/azan1.mp3"></audio>
+</div>
+           <h2 class="titulo">Información</h2>
+           <div class="contenido-info">
+             
+       <section class="Apartado" id="apartado">
+       <div class="contenedor">
+            <h2 class="titulo">Elige el apartado con el que deseas empezar</h2>
+            <div class="galeria-apart">
+              <div class="imagen-apart">
+                <a href="https://auspicious-pushy-acoustic.glitch.me">
+                  <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/coran.jpg?v=1653732099279">
+                       </a>
+                <div class="hover-galeria">
+                  <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/icono1.png?v=1653765717900" alt="">
+                  <p>
+                    Coran (القرآن)
+                  </p>
+                  </div>
+              </div>
+              <div class="imagen-apart">
+                <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/arabe2.jpg?v=1653735520328" alt="" class="imagen-libro">
+                <div class="hover-galeria">
+                  <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/icono1.png?v=1653765717900" alt="">
+                  <p>
+                    Aprender el árabe </p> 
+                     <p>  (تعلم اللغة العربية) </p>
+                  </div>
+              </div>
+              <div class="imagen-apart">
+                <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/rezar.jpg?v=1655729691501" alt="" class="imagen-libro">
+                <div class="hover-galeria">
+                  <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/icono1.png?v=1653765717900" alt="">
+                  <p>
+                    Salat(صلاة)
+                  </p>
+                  </div>
+              </div>
+              <div class="imagen-apart">
+                <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/historia.jpg?v=1655729685782" alt="" class="imagen-libro">
+                <div class="hover-galeria">
+                  <img src="https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/icono1.png?v=1653765717900" alt="">
+                  <p>
+                    Historia(تاريخ)
+                  </p>
+                  </div>
+              </div>
+             </div>
+          </div>
+      </div>
+  </section>
+    </main>
+    <footer>
+      <div class="contenedor-footer">
+        <div class="content-foo">
+          <h4>Telefono:</h4>
+          <p></p>
+       </div>
+        <div class="content-foo">
+          <h4>Email:</h4>
+          <p></p>
+       </div>
+      <div class="content-foo">
+          <h4>Adresa:</h4>
+          <p></p>
+       </div>
+      </div>
+      <h2 class="titulo-final">&copy;¡Espero que te guste!</h2>
+   </footer>
+     <script src="script.js"></script>
+  </body>
+</html>

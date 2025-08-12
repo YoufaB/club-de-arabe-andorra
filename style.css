@@ -1,0 +1,437 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+  
+body{
+    font-family: 'Kanit', sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 30px; /* o el valor que prefieras */
+}
+
+#salat-times {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  padding: 10px;
+  margin-top: 20px;
+  overflow-x: visible;
+  scroll-snap-type: none;
+
+
+}
+
+.salat-card {
+  transition: all 0.3s ease;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.highlight {
+  transform: scale(1.3);
+  transition: transform 0.5s ease;
+}
+
+.flash {
+  animation: flash 1s infinite;
+}
+
+@keyframes flash {
+  0%, 100% { background-color: #e0e0e0; }
+  50% { background-color: #d0d0d0; } /* Gris un poco más oscuro */
+}
+
+@keyframes highlight {
+  0% { background-color: #eeeeee; transform: scale(1.3); }
+  50% { background-color: #cccccc; transform: scale(1.35); }
+  100% { background-color: #eeeeee; transform: scale(1.3); }
+}
+
+.salat-card.active {
+  animation: highlight 2s infinite;
+  border: 2px solid #b8860b;
+  box-shadow: 0 0 10px #b8860b;
+  z-index: 10;
+}
+
+
+#btnAudio {
+  margin: 10px auto;
+  display: block;
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  background-color: #b8860b; /* Verde oscuro */
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 121, 107, 0.4);
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+#btnAudio:hover {
+  background: linear-gradient(45deg, #ffd700, #b8860b);
+  box-shadow: 0 6px 12px rgba(255, 215, 0, 0.8);
+}
+
+#btnAudio:active {
+  background: linear-gradient(45deg, #ffd700, #b8860b); /* dorado más oscuro al hacer click */
+  box-shadow: 0 2px 4px rgba(153, 103, 0, 0.8);
+  transform: scale(0.95); /* pequeño efecto de "presionado" */
+}
+
+#tiempo {
+  font-size: 50px;
+  margin: 10px;
+  
+}
+
+
+.salat-card .nombre {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.salat-card .hora {
+  font-size: 18px;
+  color: #333;
+}
+
+
+
+
+h2 {
+  color: #00796b;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 5px 0;
+}
+  
+.contenedor{
+  padding: 60px 0;
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  overflow: hidden;
+} 
+  
+
+.reloj{
+  display: inline-block;
+  color: #ad7b10;
+  padding: 30px;
+  font-weight: bold;
+  font-size: 40px;
+  box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.5),
+               10px 10px 10px rgba(0,0,0,0.1),
+               inset -8px -8px 15px rgba(255, 255, 255, 0.5),
+               inset 10px 10px 10px rgba(0,0,0,0.1);
+    
+}
+    
+.titulo{
+  color: #A9A9A9;
+  font-size: 30px;
+  text-align:center;
+  margin-bottom: 60px;
+}  
+
+/*Header*/
+
+header {
+  width: 100%;
+  height: 600px;
+  background: #6D6027;  
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, hsl(80, 95%, 50%, 0.100), #6D6027), url(https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/islam3.jpg?v=1653732107203); 
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, hsl(80, 95%, 50%, 0.100), #6D6027), url(https://cdn.glitch.global/ae3e4b6c-eef4-4739-ad91-2d8c0bc64422/islam3.jpg?v=1653732107203);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+}
+  
+nav{
+  text-align: right;
+  padding: 30px 50px 0 0;
+}
+
+nav > a{
+  color: #FFFFFF;
+  font-weight: 300;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+nav > a:hover{
+  text-decoration: underline;
+}
+
+header .texto-header{
+  display: flex;
+  height: 430px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.texto-header h1{
+  font-size: 50px;
+  color: #FFFFFF;
+}
+
+.wave{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+.sonido{
+  border-right: 10px;
+}
+
+/* About us*/
+
+.contenido-info{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.imagen-islam1{
+  top: 900px;
+  left: 200px;
+  width: 100%;
+  border-radius: 500px;
+}
+
+.imagen-islam2{
+  top: 1100px;
+  left: 1400px;
+  width: 100%;
+  border-radius: 500px;
+}
+
+.imagen-islam3{
+  top: 500px;
+  left: 700px;
+  width: 100%;
+  border-radius: 500px;
+}
+
+.contenido-info .contenido-textos{
+  width: 48%;
+}
+
+.contenido-textos h3{
+  margin-bottom: 15px;
+}
+
+.contenido-textos h3 span1{
+  background: #808080;
+  color: #FFFF;
+  border-radius: 50%;
+  display: inline-block;
+  text-align: center;
+  width: 30px;
+  height: 30px;
+  padding: 2px;
+  margin-right: 5px;
+}
+  
+.contenido-textos p{
+  padding: 0px 0px 0px 15px;
+  font-weight: 300;
+  text-align: justify;
+}
+
+/*Galeria*/
+
+.Apartado{
+  background: #F2F2F2;
+}
+
+.galeria-apart{
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.imagen-apart{
+  width: 90%;
+  margin-bottom: 20px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 0 6px 0 rgba(0, 0, 0, .5);
+}
+
+.imagen-apart >img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+  
+.hover-galeria{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  /* transform: scale(0); */
+  background: hsla(0, 0%, 50%, 0.7);
+  transition: transform .5s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hover-galeria img{
+  width: 50px;
+  
+}
+
+.hover-galeria p{
+  color: #F2F2F2;
+}
+
+.imagen-apart:hover .hover-galeria{
+  transform: scale(0);
+}
+
+/*footer*/
+
+footer{
+  background: #414141;
+  padding: 60px 0 30px 0;
+  margin: auto;
+  overflow: hidden;
+}
+
+.contenedor-footer{
+  display: flex;
+  width: 90%;
+  justify-content: space-evenly;
+  margin: auto;
+  padding-bottom: 50px;
+  border-bottom: 1px solid #ccc;
+}
+
+.content.foo{
+  text-align: center;
+}
+
+.content-foo h4{
+  color: #FFFF;
+  border-bottom: 3px solid #af20d3;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.content-foo p{
+  color: #ccc;
+}
+
+.titulo-final{
+  text-align: center;
+  font-size: 24px;
+  margin: 20px 0 0 0;
+  color: #9e9797;
+}
+  
+@media screen and (max-width: 900px)}
+  header{
+    background-position: center;
+}
+
+.contenido-info{
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenido-info .contenido-textos{
+  width: 90%;
+}
+
+.imagen-islam1{
+  width: 90%;
+}
+  
+/* Galeria */
+
+.imagen-apart{
+  width: 44%;
+}
+
+}
+
+@media screen and (max-width:500px){
+  nav{
+    text-align:center;
+    padding: 30px 0 0 0;
+  }
+  
+  nav > a{
+    margin-right: 5px;
+  }
+
+  .texto-header h1{
+    font-size: 35px;
+  }
+  
+  .texto-header h2{
+    font-size: 20px
+  }
+  
+  /* ABOUT US */
+  
+  .imagen-islam1{
+    margin-bottom: 60px;
+    width: 99%;
+  }
+  
+  .contenido-info .contenido-texto{
+    width: 95%;
+  }
+  
+  
+
+    
+    
+    
+
+  
+  
+  
+  
+  
+
+    
+  
+  
+  
+  
